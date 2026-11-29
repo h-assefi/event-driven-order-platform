@@ -1,0 +1,14 @@
+
+spring:
+  datasource:
+    url: ${ORDER_DB_URL:jdbc:postgresql://localhost:5433/order_db}
+    username: ${ORDER_DB_USER:order_user}
+
+  rabbitmq:
+    host: ${RABBITMQ_HOST:localhost}
+    username: ${RABBITMQ_USER:platform_user}
+
+management:
+  endpoint:
+    health:
+      show-details: always
